@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Stayd — Legal</title>
+<style>
+  :root {
+    --slate: #3A5880;
+    --copper: #A85030;
+    --text: #1C1C1E;
+    --body: #3C3C43;
+    --secondary: #8E8E93;
+    --bg: #FFFFFF;
+    --card: #F2F2F7;
+    --separator: #E5E5EA;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "SF Pro Text", "Segoe UI", sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 64px 24px 96px;
+  }
+  h1 {
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: -0.4px;
+    color: var(--slate);
+    margin: 0 0 8px;
+  }
+  .lede {
+    color: var(--body);
+    font-size: 17px;
+    margin: 0 0 48px;
+  }
+  .card {
+    display: block;
+    padding: 20px 22px;
+    border: 1px solid var(--separator);
+    border-radius: 14px;
+    text-decoration: none;
+    color: var(--text);
+    margin-bottom: 14px;
+    transition: background 120ms ease;
+  }
+  .card:hover {
+    background: var(--card);
+  }
+  .card-title {
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--slate);
+    margin: 0 0 4px;
+  }
+  .card-body {
+    font-size: 15px;
+    color: var(--secondary);
+    margin: 0;
+  }
+  .footer {
+    margin-top: 56px;
+    font-size: 13px;
+    color: var(--secondary);
+  }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>Stayd</h1>
+    <p class="lede">Legal information for the Stayd app.</p>
+
+    <a class="card" href="privacy.html">
+      <p class="card-title">Privacy Policy</p>
+      <p class="card-body">What we store, who can see it, and what we never do.</p>
+    </a>
+
+    <a class="card" href="terms.html">
+      <p class="card-title">Terms of Use</p>
+      <p class="card-body">Subscription terms, account rules, and your rights.</p>
+    </a>
+
+    <p class="footer">Questions? Email <a href="mailto:quinten@quintengish.com">quinten@quintengish.com</a>.</p>
+  </main>
+</body>
+</html>
